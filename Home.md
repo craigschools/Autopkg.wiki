@@ -1,4 +1,4 @@
-**## Documentation for my learning process on how to create Autopkg recipes:**
+**Documentation for my learning process on how to create Autopkg recipes:**
 
 ***
 
